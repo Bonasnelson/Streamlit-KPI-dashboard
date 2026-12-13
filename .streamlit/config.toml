@@ -1,0 +1,14 @@
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#257de0"
+baseRadius = "0.75rem"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894"]
